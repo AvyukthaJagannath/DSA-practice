@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 6 | 0 | 8 |
+| 2 | 7 | 0 | 9 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,4 +21,5 @@ My solutions to LeetCode problems.
 | 0108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Array, Divide and Conquer, Tree, Binary Search Tree, Binary Tree | [Python](Easy/0108-convert-sorted-array-to-binary-search-tree/solution.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [Python3](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
 | 2946 | [Matrix Similarity After Cyclic Shifts](https://leetcode.com/problems/matrix-similarity-after-cyclic-shifts/) | Easy | Array, Math, Matrix, Simulation | [Python](Easy/2946-matrix-similarity-after-cyclic-shifts/solution.py) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Two Pointers, String | [Python3](Medium/3983-subsequence-after-one-replacement/solution.py) |
 <!-- problems:end -->
